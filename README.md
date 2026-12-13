@@ -19,6 +19,14 @@ experiments and research reproducers.
 More about each one: [i-314.com/open-source](https://i-314.com/open-source.html) ·
 [en español](https://i-314.com/open-source-es.html)
 
+### Cite
+
+Archived on Zenodo, in the [I-314 Research](https://zenodo.org/communities/i-314) community:
+
+- Q-MONITOR-314 (software): [10.5281/zenodo.25140874](https://doi.org/10.5281/zenodo.25140874)
+- PQC cryptanalysis experiments: [10.5281/zenodo.25140876](https://doi.org/10.5281/zenodo.25140876)
+- Tool Output Mimicry (paper): [10.5281/zenodo.19794072](https://doi.org/10.5281/zenodo.19794072) · reproducer: [10.5281/zenodo.19826743](https://doi.org/10.5281/zenodo.19826743)
+
 ### Links
 
 [Website](https://i-314.com) · [Q-MONITOR-314 observatory](https://qmonitor.i-314.com) ·
