@@ -27,6 +27,17 @@ Archived on Zenodo, in the [I-314 Research](https://zenodo.org/communities/i-314
 - PQC cryptanalysis experiments: [10.5281/zenodo.25140876](https://doi.org/10.5281/zenodo.25140876)
 - Tool Output Mimicry (paper): [10.5281/zenodo.19794072](https://doi.org/10.5281/zenodo.19794072) · reproducer: [10.5281/zenodo.19826743](https://doi.org/10.5281/zenodo.19826743)
 
+### Products and services
+
+[Q-CIPHER](https://i-314.com/q-cipher.html), post-quantum encryption gateway ·
+[Q-LAB-314](https://i-314.com/q-lab.html), post-quantum training and red team lab ·
+[AI-Egis](https://i-314.com/ai-egis.html), AI red teaming and runtime protection ·
+[CBOM & Cryptographic Pentesting](https://i-314.com/cryptographic-security-testing.html) ·
+[Post-quantum migration](https://i-314.com/pqc-migration.html)
+
+Guides: [What is post-quantum cryptography?](https://i-314.com/post-quantum-cryptography.html) ·
+[OWASP Top 10 for LLM applications](https://i-314.com/owasp-llm-top-10.html)
+
 ### Links
 
 [Website](https://i-314.com) · [Q-MONITOR-314 observatory](https://qmonitor.i-314.com) ·
